@@ -1,0 +1,7 @@
+[console_scripts]
+altitude_publisher = drone_comms.altitude_pub:main
+altitude_subscriber = drone_comms.altitude_monitor:main
+keyboard_arm = drone_comms.keyboard_arm:main
+rangefinder_monitor = drone_comms.rangefinder_monitor:main
+square_flight = drone_comms.square_flight:main
+
